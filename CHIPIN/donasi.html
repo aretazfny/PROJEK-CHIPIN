@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ChipIN - Donasi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Support Kreator</h2>
+      <p class="subtitle">Tunjukkan dukunganmu 💙</p>
+      <form>
+        <!-- NOMINAL CEPAT -->
+        <div class="nominal-grid">
+          <div class="nominal-btn">10K</div>
+          <div class="nominal-btn">20K</div>
+          <div class="nominal-btn">50K</div>
+          <div class="nominal-btn">100K</div>
+          <div class="nominal-btn">200K</div>
+          <div class="nominal-btn">500K</div>
+        </div>
+
+        <!-- CUSTOM NOMINAL -->
+        <input id="nominal-random" type="number" placeholder="Atau masukkan nominal sendiri (Rp)" required />
+
+        <!-- NAMA -->
+        <input type="text" placeholder="Nama kamu" required />
+
+        <!-- PESAN -->
+        <textarea placeholder="Tulis pesan untuk kreator..." required></textarea>
+
+        <!-- OPTIONS -->
+        <div class="options">
+          <label><input type="checkbox" /> Kirim sebagai anonim</label>
+          <label><input type="checkbox" /> Tampilkan pesan ke publik</label>
+        </div>
+
+        <!-- SUBMIT -->
+        <button type="submit" class="btn">Kirim Donasi 🚀</button>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
